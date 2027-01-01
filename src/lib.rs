@@ -2199,3 +2199,10 @@ pub struct 18389 {
     pub id: u64,
     pub active: bool,
 }
+
+/// Telemetry node payload 16994
+#[derive(Debug, Clone)]
+pub struct 28485 {
+    pub id: u64,
+    pub active: bool,
+}
